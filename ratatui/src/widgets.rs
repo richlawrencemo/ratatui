@@ -45,6 +45,7 @@
 //!
 //! - [`Block`]: a basic widget that draws a block with optional borders, titles and styles.
 //! - [`BarChart`]: displays multiple datasets as bars with optional grouping.
+//! - [`BoxPlot`]: displays one or more distributions as box-and-whisker plots.
 //! - [`calendar::Monthly`]: displays a single month.
 //! - [`Canvas`]: draws arbitrary shapes using drawing characters.
 //! - [`Chart`]: displays multiple datasets as a lines or scatter graph.
@@ -670,6 +671,7 @@ pub use ratatui_widgets::block::{
     Block, BlockExt, CellEffect, Dimmed, Padding, Shadow, TitlePosition, dimmed,
 };
 pub use ratatui_widgets::borders::{BorderType, Borders};
+pub use ratatui_widgets::boxplot::{BoxPlot, BoxPlotItem};
 #[cfg(feature = "widget-calendar")]
 pub use ratatui_widgets::calendar;
 pub use ratatui_widgets::canvas;

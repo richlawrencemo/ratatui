@@ -35,6 +35,7 @@
 //!
 //! - [`BarChart`]: displays multiple datasets as bars with optional grouping.
 //! - [`Block`]: a basic widget that draws a block with optional borders, titles, and styles.
+//! - [`BoxPlot`]: displays one or more distributions as box-and-whisker plots.
 //! - [`calendar::Monthly`]: displays a single month.
 //! - [`Canvas`]: draws arbitrary shapes using drawing characters.
 //! - [`Chart`]: displays multiple datasets as lines or scatter graphs.
@@ -53,6 +54,7 @@
 //!
 //! [`BarChart`]: crate::barchart::BarChart
 //! [`Block`]: crate::block::Block
+//! [`BoxPlot`]: crate::boxplot::BoxPlot
 //! [`calendar::Monthly`]: crate::calendar::Monthly
 //! [`Canvas`]: crate::canvas::Canvas
 //! [`Chart`]: crate::chart::Chart
@@ -115,6 +117,7 @@ extern crate std;
 pub mod barchart;
 pub mod block;
 pub mod borders;
+pub mod boxplot;
 pub mod canvas;
 pub mod chart;
 pub mod clear;

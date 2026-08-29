@@ -31,6 +31,10 @@ cargo run -p ratatui-widgets --example example-name
 
 ![Block][block.gif]
 
+## BoxPlot
+
+![BoxPlot][boxplot.gif]
+
 ## Calendar
 
 ![Calendar][calendar.gif]
@@ -86,6 +90,7 @@ cargo run -p ratatui-widgets --example example-name
 [barchart-grouped.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/barchart-grouped.gif?raw=true
 [barchart.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/barchart.gif?raw=true
 [block.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/block.gif?raw=true
+[boxplot.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/boxplot.gif?raw=true
 [calendar.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/calendar.gif?raw=true
 [canvas.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/canvas.gif?raw=true
 [chart.gif]: https://github.com/ratatui/ratatui/blob/images/widget-examples/chart.gif?raw=true
